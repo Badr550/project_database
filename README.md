@@ -6,10 +6,10 @@ A relational database for a restaurant, designed from scratch: the first ERD, no
 
 | File | What it is |
 | --- | --- |
-| `queries (2).sql` | The full script: CREATE TABLE statements, sample data, and five analysis queries |
-| `Database_Project_Report (3).pdf` | The project report: entities, relationships, the normalisation steps and why each change was made |
-| `ERD_after_normlazaion.png` | The ERD after normalisation |
-| `Mapping_after_normla.pdf` | The mapping from the ERD to the relational tables |
+| `queries.sql` | The full script: CREATE TABLE statements, sample data, and five analysis queries |
+| `Database_Project_Report.pdf` | The project report: entities, relationships, the normalisation steps and why each change was made |
+| `ERD_after_normalisation.png` | The ERD after normalisation |
+| `Mapping_after_normalisation.pdf` | The mapping from the ERD to the relational tables |
 | `Run query1_query2.png`, `Run query3_query4.png`, `Run query5.png` | Screenshots of the five queries and their results |
 
 ## Tables
@@ -46,4 +46,4 @@ The final script uses a surrogate `OrderItemID` key on `OrderItem` so each row c
 
 ## How to run it
 
-The script uses MySQL syntax (backticks around table names). Open `queries (2).sql` in MySQL Workbench or run it with the MySQL command line client, then execute it in order: it creates the tables, inserts the sample rows, selects the contents of every table, then runs the five queries.
+The script uses MySQL syntax (backticks around table names). Open `queries.sql` in MySQL Workbench or run it with the MySQL command line client, then execute it in order: it creates the tables, inserts the sample rows, selects the contents of every table, then runs the five queries.
